@@ -1,1 +1,1 @@
-This is my first training file
+This is my first training file for diff
